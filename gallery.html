@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery 📸</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="page-content fade-in">
+            <button class="btn-back" onclick="goToPage('memories')">← Back</button>
+            
+            <div class="content-card">
+                <h1>Our Beautiful Moments 📸</h1>
+                <p class="subtitle-text">Captured memories that mean the world to me</p>
+                
+                <div class="photo-gallery">
+                    <!-- Photo 1 -->
+                    <div class="photo-item">
+                        <img src="photo1.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Every moment with you is precious</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 2 -->
+                    <div class="photo-item">
+                        <img src="photo2.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Your smile brightens my day</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 3 -->
+                    <div class="photo-item">
+                        <img src="photo3.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Forever grateful for you</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 4 -->
+                    <div class="photo-item">
+                        <img src="photo4.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Love in every frame</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 5 -->
+                    <div class="photo-item">
+                        <img src="photo5.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">You are my sunshine</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Photo 6 -->
+                    <div class="photo-item">
+                        <img src="photo6.jpg" alt="Our beautiful memory" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <p class="photo-caption">Making memories with you</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-note">
+                    <p>💝 <strong>Note:</strong> Replace photo1.jpg, photo2.jpg, etc. with your actual photo filenames</p>
+                </div>
+                
+                <button class="btn-main" onclick="goToPage('wishes')">
+                    <span class="btn-text">Continue to Wishes 🌟</span>
+                    <span class="btn-emoji">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
